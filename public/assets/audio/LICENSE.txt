@@ -1,0 +1,13 @@
+Track: wedding-melody.mp3
+Title: Pearl & Lavender Nocturne (Original Seamless Instrumental Loop)
+Composer: Original algorithmic synthesis created for this wedding invitation
+Duration: ~32 seconds (exact bar-aligned seamless loop)
+Format: MP3, 128 kbps stereo, 44.1 kHz
+License: CC0 1.0 Universal (Public Domain Dedication)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+You may freely copy, modify, distribute, and perform this audio track without
+restriction or attribution. To replace it with your own royalty-free or licensed
+romantic instrumental track, overwrite `public/assets/audio/wedding-melody.mp3`
+(keep file size <= 3 MB at 96-128 kbps MP3/AAC for fast mobile streaming) and
+update this LICENSE.txt with the new track's source and license details.

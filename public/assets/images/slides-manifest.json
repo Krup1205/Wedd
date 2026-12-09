@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-07T20:24:06.603Z",
+  "slides": [
+    {
+      "id": "DSC00367",
+      "alt": "Samiya and Riyaz",
+      "width": 4672,
+      "height": 7008,
+      "focal": "50% 24%",
+      "fallback": "./assets/images/optimized/DSC00367-1080.jpg",
+      "webp": [
+        {
+          "width": 480,
+          "src": "./assets/images/optimized/DSC00367-480.webp"
+        },
+        {
+          "width": 768,
+          "src": "./assets/images/optimized/DSC00367-768.webp"
+        },
+        {
+          "width": 1080,
+          "src": "./assets/images/optimized/DSC00367-1080.webp"
+        },
+        {
+          "width": 1600,
+          "src": "./assets/images/optimized/DSC00367-1600.webp"
+        }
+      ]
+    },
+    {
+      "id": "DSC00334",
+      "alt": "Samiya and Riyaz",
+      "width": 7008,
+      "height": 4672,
+      "focal": "50% 24%",
+      "fallback": "./assets/images/optimized/DSC00334-1080.jpg",
+      "webp": [
+        {
+          "width": 480,
+          "src": "./assets/images/optimized/DSC00334-480.webp"
+        },
+        {
+          "width": 768,
+          "src": "./assets/images/optimized/DSC00334-768.webp"
+        },
+        {
+          "width": 1080,
+          "src": "./assets/images/optimized/DSC00334-1080.webp"
+        },
+        {
+          "width": 1600,
+          "src": "./assets/images/optimized/DSC00334-1600.webp"
+        }
+      ]
+    },
+    {
+      "id": "DSC00363",
+      "alt": "Samiya and Riyaz",
+      "width": 4672,
+      "height": 7008,
+      "focal": "50% 24%",
+      "fallback": "./assets/images/optimized/DSC00363-1080.jpg",
+      "webp": [
+        {
+          "width": 480,
+          "src": "./assets/images/optimized/DSC00363-480.webp"
+        },
+        {
+          "width": 768,
+          "src": "./assets/images/optimized/DSC00363-768.webp"
+        },
+        {
+          "width": 1080,
+          "src": "./assets/images/optimized/DSC00363-1080.webp"
+        },
+        {
+          "width": 1600,
+          "src": "./assets/images/optimized/DSC00363-1600.webp"
+        }
+      ]
+    },
+    {
+      "id": "DSC00419",
+      "alt": "Samiya and Riyaz",
+      "width": 7008,
+      "height": 4672,
+      "focal": "50% 24%",
+      "fallback": "./assets/images/optimized/DSC00419-1080.jpg",
+      "webp": [
+        {
+          "width": 480,
+          "src": "./assets/images/optimized/DSC00419-480.webp"
+        },
+        {
+          "width": 768,
+          "src": "./assets/images/optimized/DSC00419-768.webp"
+        },
+        {
+          "width": 1080,
+          "src": "./assets/images/optimized/DSC00419-1080.webp"
+        },
+        {
+          "width": 1600,
+          "src": "./assets/images/optimized/DSC00419-1600.webp"
+        }
+      ]
+    },
+    {
+      "id": "DSC00424",
+      "alt": "Samiya and Riyaz",
+      "width": 4672,
+      "height": 7008,
+      "focal": "50% 24%",
+      "fallback": "./assets/images/optimized/DSC00424-1080.jpg",
+      "webp": [
+        {
+          "width": 480,
+          "src": "./assets/images/optimized/DSC00424-480.webp"
+        },
+        {
+          "width": 768,
+          "src": "./assets/images/optimized/DSC00424-768.webp"
+        },
+        {
+          "width": 1080,
+          "src": "./assets/images/optimized/DSC00424-1080.webp"
+        },
+        {
+          "width": 1600,
+          "src": "./assets/images/optimized/DSC00424-1600.webp"
+        }
+      ]
+    }
+  ]
+}
